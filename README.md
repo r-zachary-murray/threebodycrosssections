@@ -4,7 +4,7 @@ A repository to hold the cross sections generated in "Numerical Determination of
 
 ![crosssections](./basins_theta.gif)
 
-
+# Cross sections are held in the file:
 # `cross_sections_two_body.csv`
 
 This file contains the results of two-body scattering simulations, storing the numerically measured interaction cross sections and key system parameters.
